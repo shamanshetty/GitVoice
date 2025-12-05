@@ -1,0 +1,7 @@
+{
+  "name": "GitVoice",
+  "description": "Turn any GitHub Repository into an Audio Walkthrough. GitVoice is an AI-powered code narrator that explains logic in a human voice.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
