@@ -34,7 +34,7 @@ Developers spend **70% of their time reading code**. For visually impaired devel
 
 1.  **Input:** User provides a GitHub URL or voice question (via **Deepgram**).
 2.  **Processing:** * The app fetches raw code from GitHub.
-    * **Google Gemini 1.5 Flash** analyzes the code logic and generates a "narrative script".
+    * **TNG: R1T Chimera** analyzes the code logic and generates a "narrative script".
 3.  **Output:** * **Murf Falcon API** streams the text-to-speech audio in real-time.
     * Streamlit plays the audio instantly to the user.
 
